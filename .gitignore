@@ -1,0 +1,7 @@
+.vs/
+bin/
+logs/
+obj/
+packages/
+*.sln
+*.vbproj.user
